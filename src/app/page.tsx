@@ -52,7 +52,7 @@ export default function HomePage() {
     >
       <main className="container mx-auto p-4">
         <div className="grid grid-cols-1 lg:grid-cols-4 gap-6 h-[calc(100vh-5rem)]">
-          <div className="lg:col-span-1 space-y-4">
+          <div className="lg:col-span-1 space-y-4 overflow-y-auto scrollbar">
             <SearchAndFilter
               onSearchChange={setSearchQuery}
               filters={filters}
